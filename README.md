@@ -40,27 +40,23 @@ A tradução está integralmente implementada. A versão v0.90 disponibiliza o t
 
 ### Interfaces e campanha
 
-| Tutorial de Marin | Atributos e armadura |
-| --- | --- |
-| ![Tutorial de Marin](screenshots/02-tutorial-marin.png) | ![Atributos e armadura](screenshots/03-atributos.png) |
-
-| Exploração | Menu de viagem | Casa de Mu |
+| Tutorial de Marin | Atributos e armadura | Exploração |
 | --- | --- | --- |
-| ![Exploração](screenshots/04-exploracao.png) | ![Menu de viagem](screenshots/05-viagem.png) | ![Casa de Mu](screenshots/06-dialogo-mu.png) |
+| <img src="screenshots/02-tutorial-marin.png" alt="Tutorial de Marin" width="224"> | <img src="screenshots/03-atributos.png" alt="Atributos e armadura" width="224"> | <img src="screenshots/04-exploracao.png" alt="Exploração" width="224"> |
 
-| Distribuição de poderes | Mensagem de combate | Sistema de senhas |
+| Menu de viagem | Casa de Mu | Sistema de senhas |
 | --- | --- | --- |
-| ![Distribuição de poderes](screenshots/07-poderes.png) | ![Mensagem de combate](screenshots/11-acao-de-combate.png) | ![Sistema de senhas](screenshots/12-senha.png) |
+| <img src="screenshots/05-viagem.png" alt="Menu de viagem" width="224"> | <img src="screenshots/06-dialogo-mu.png" alt="Casa de Mu" width="224"> | <img src="screenshots/12-senha.png" alt="Sistema de senhas" width="224"> |
 
-### Golpes especiais traduzidos
+### Combate e golpes especiais
 
-**Inscrição animada — Cometa de Pégaso**
-
-<p align="center"><img src="screenshots/13-cometa-de-pegaso-inscricao.png" alt="Cometa de Pégaso: inscrição animada em português durante a batalha" width="448"></p>
+| Distribuição de poderes | Mensagem de combate | Inscrição animada — Cometa de Pégaso |
+| --- | --- | --- |
+| <img src="screenshots/07-poderes.png" alt="Distribuição de poderes" width="224"> | <img src="screenshots/11-acao-de-combate.png" alt="Mensagem de combate" width="224"> | <img src="screenshots/13-cometa-de-pegaso-inscricao.png" alt="Inscrição animada — Cometa de Pégaso" width="224"> |
 
 | Cometa de Pégaso | Trovão Aurora | Onda Relâmpago |
 | --- | --- | --- |
-| ![Barra Cometa de Pégaso](screenshots/08-cometa-de-pegaso.png) | ![Barra Trovão Aurora](screenshots/09-trovao-aurora.png) | ![Barra Onda Relâmpago](screenshots/10-onda-relampago.png) |
+| <img src="screenshots/08-cometa-de-pegaso.png" alt="Cometa de Pégaso" width="224"> | <img src="screenshots/09-trovao-aurora.png" alt="Trovão Aurora" width="224"> | <img src="screenshots/10-onda-relampago.png" alt="Onda Relâmpago" width="224"> |
 
 As capturas desta galeria são identificadas na documentação do projeto como provenientes da V0.90 (build V584). A inscrição animada foi capturada no quadro 42.355 de uma reprodução da campanha no Beetle; as demais imagens provêm dos testes anteriores.
 
