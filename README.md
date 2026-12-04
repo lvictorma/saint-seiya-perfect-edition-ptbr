@@ -50,7 +50,7 @@ A tradução está integralmente implementada. A versão v0.90 disponibiliza o t
 
 ### Combate e golpes especiais
 
-| Distribuição de poderes | Mensagem de combate | Inscrição animada — Cometa de Pégaso |
+| Distribuição de poderes | Mensagem de combate | Inscrição animada |
 | --- | --- | --- |
 | <img src="screenshots/07-poderes.png" alt="Distribuição de poderes" width="224"> | <img src="screenshots/11-acao-de-combate.png" alt="Mensagem de combate" width="224"> | <img src="screenshots/13-cometa-de-pegaso-inscricao.png" alt="Inscrição animada — Cometa de Pégaso" width="224"> |
 
