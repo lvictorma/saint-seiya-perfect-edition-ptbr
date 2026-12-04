@@ -1,0 +1,120 @@
+[
+  {
+    "arquivo": "01-titulo.png",
+    "origem": "WSC_V603_INCREMENTAL_HOMOLOGACAO.zip",
+    "entrada": "MESEN_V090_1200.png",
+    "dimensoes": [
+      224,
+      144
+    ]
+  },
+  {
+    "arquivo": "02-tutorial-marin.png",
+    "origem": "WSC_V584_PONTUACAO(1).zip",
+    "entrada": "replay/checkpoint_1780.png",
+    "dimensoes": [
+      224,
+      144
+    ]
+  },
+  {
+    "arquivo": "03-atributos.png",
+    "origem": "WSC_V593_MESEN_ARES_PROGRESSAO(1).zip",
+    "entrada": "ares/attr/cap_534741.png",
+    "dimensoes": [
+      237,
+      144
+    ]
+  },
+  {
+    "arquivo": "04-exploracao.png",
+    "origem": "WSC_V593_MESEN_ARES_PROGRESSAO(1).zip",
+    "entrada": "mesen/mesen_train/frame_10000.png",
+    "dimensoes": [
+      224,
+      144
+    ]
+  },
+  {
+    "arquivo": "05-viagem.png",
+    "origem": "WSC_V597_INCREMENTAL_INTERFACES.zip",
+    "entrada": "travel_191323.png",
+    "dimensoes": [
+      224,
+      144
+    ]
+  },
+  {
+    "arquivo": "06-dialogo-mu.png",
+    "origem": "WSC_V599_INCREMENTAL_MU.zip",
+    "entrada": "walk_16.png",
+    "dimensoes": [
+      224,
+      144
+    ]
+  },
+  {
+    "arquivo": "07-poderes.png",
+    "origem": "WSC_V584_PONTUACAO(1).zip",
+    "entrada": "replay/checkpoint_30000.png",
+    "dimensoes": [
+      224,
+      144
+    ]
+  },
+  {
+    "arquivo": "08-cometa-de-pegaso.png",
+    "origem": "WSC_V597_INCREMENTAL_INTERFACES.zip",
+    "entrada": "cometa_41801.png",
+    "dimensoes": [
+      224,
+      144
+    ]
+  },
+  {
+    "arquivo": "09-trovao-aurora.png",
+    "origem": "WSC_V597_INCREMENTAL_INTERFACES.zip",
+    "entrada": "trovao_315515.png",
+    "dimensoes": [
+      224,
+      144
+    ]
+  },
+  {
+    "arquivo": "10-onda-relampago.png",
+    "origem": "WSC_V597_INCREMENTAL_INTERFACES.zip",
+    "entrada": "onda_349644.png",
+    "dimensoes": [
+      224,
+      144
+    ]
+  },
+  {
+    "arquivo": "11-acao-de-combate.png",
+    "origem": "WSC_V593_MESEN_ARES_PROGRESSAO(1).zip",
+    "entrada": "mesen/mesen_auto/frame_20000.png",
+    "dimensoes": [
+      224,
+      144
+    ]
+  },
+  {
+    "arquivo": "12-senha.png",
+    "origem": "WSC_V601_INCREMENTAL_GOLPES_E_SENHA.zip",
+    "entrada": "password_02.png",
+    "dimensoes": [
+      224,
+      144
+    ]
+  },
+  {
+    "arquivo": "13-cometa-de-pegaso-inscricao.png",
+    "origem": "V584 (CRC32 A4F13054), Beetle WonderSwan, replay campaign_441 a partir de inicialização própria",
+    "entrada": "quadro 42355",
+    "dimensoes": [
+      224,
+      144
+    ],
+    "sha256": "550fb07c2c133c6b5784291100c51916889d7b192101c1ddc980f8ca4230e232"
+  }
+]
