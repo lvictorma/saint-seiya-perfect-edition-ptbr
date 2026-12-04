@@ -3,9 +3,9 @@
 **Os Cavaleiros do Zodíaco: A Lenda Dourada — Edição Completa**  
 WonderSwan Color · Bandai · 2003 · Tradução PT-BR V0.90 · Soldier Dream Projects
 
-Tradução independente para o português do Brasil de *Saint Seiya: Ougon Densetsu Hen — Perfect Edition*, jogo lançado no Japão para WonderSwan Color que reúne e recria as aventuras dos dois jogos clássicos de Saint Seiya do Famicom. Acompanhe Seiya e os demais Cavaleiros de Bronze da Guerra Galática à batalha no Santuário, combinando exploração, treinamento e combates estratégicos.
+Projeto independente de tradução integral para o português brasileiro de *Saint Seiya: Ougon Densetsu Hen — Perfect Edition*, jogo lançado no Japão para WonderSwan Color que reúne e recria as aventuras dos dois jogos clássicos de Saint Seiya do Famicom. Acompanhe Seiya e os demais Cavaleiros de Bronze da Guerra Galática à batalha no Santuário, combinando exploração, treinamento e combates estratégicos.
 
-A V0.90 é a primeira versão pública de testes deste projeto, preparada para permitir que os fãs desfrutem da aventura em português, preservando a identidade visual e a jogabilidade do original japonês.
+A tradução está integralmente implementada. A versão v0.90 disponibiliza o trabalho à comunidade enquanto prossegue a etapa de revisão e homologação final, com foco na fidelidade ao original japonês e na preservação da experiência de jogo.
 
 ## Capturas de tela
 
@@ -56,13 +56,15 @@ Este é um projeto de fãs desenvolvido com auxílio de inteligência artificial
 - Testes de regressão audiovisual, desempenho, menus, senhas, doze signos e missões opcionais.
 - Modo Duelo testado entre dois consoles emulados, com uma ponte serial experimental.
 
-## Limitações desta versão
+## Estado atual e validação final
 
-A V0.90 é uma versão pública de testes. Não houve homologação em hardware físico nem campanhas contínuas independentes desde Novo Jogo no Mesen e no Ares. A auditoria gráfica foi ampla, mas não exaustiva. Algumas inscrições raras foram verificadas em laboratório, sem confirmação de todos os seus acionamentos naturais. Nenhuma mudança de jogabilidade foi introduzida para forçar sua exibição.
+A tradução está completa e passou por diversas etapas de testes técnicos e de emulação. **Ainda falta a revisão humana integral in-game, mediante uma campanha completa, do início ao fim**, para verificar a qualidade textual, contextual, terminológica e gráfica da tradução e identificar eventuais problemas de funcionamento.
 
-## Como aplicar o patch
+A v0.90 é uma versão pública de testes, anterior à homologação definitiva da versão 1.0. Não houve homologação em hardware físico nem campanhas contínuas independentes desde Novo Jogo no Mesen e no Ares. A auditoria gráfica foi ampla, mas não exaustiva. Algumas inscrições raras foram verificadas em laboratório, sem confirmação de todos os seus acionamentos naturais. Nenhuma mudança de jogabilidade foi introduzida para forçar sua exibição.
 
-Baixe o pacote [`Saint-Seiya-Perfect-Edition-WSC-PTBR-v0.90.zip`](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/releases/tag/v0.90) na seção Releases. Extraia os arquivos e aplique `SaintSeiya_WSC_PTBR_V090.ips` à sua própria cópia da ROM japonesa original, com o aplicador Python incluso, Floating IPS ou outro aplicador IPS compatível.
+## Download e instalação
+
+Baixe o pacote [`Saint-Seiya-Perfect-Edition-WSC-PTBR-v0.90.zip`](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/releases/tag/v0.90) na seção Releases. Extraia os arquivos e aplique `Saint-Seiya-Perfect-Edition-WSC-PTBR-v0.90.ips` à sua própria cópia da ROM japonesa original, com o aplicador Python incluso, Floating IPS ou outro aplicador IPS compatível.
 
 | Verificação | Original (JP) | Traduzida (PT-BR) |
 |---|---|---|
@@ -73,17 +75,35 @@ O pacote inclui instruções detalhadas e verificação de integridade. Abra a R
 
 ## Histórico de versões
 
-- **V0.90:** primeira versão pública de testes (build interna V584, homologação V603).
+- **v0.90:** tradução integral implementada; primeira versão pública de testes, com revisão humana integral in-game pendente.
 
-## Relatar problemas
+## Colaboração da comunidade
 
-Encontrou algum texto incorreto, caractere japonês residual, problema de apresentação, falha sonora ou travamento? Abra uma Issue neste repositório e informe o emulador e sua versão, a cena, os passos para reproduzir o problema e, se possível, uma captura de tela ou savestate. Informe também o CRC32 da ROM traduzida. Não envie arquivos de ROM.
+A participação da comunidade é bem-vinda para a revisão final. Encontrou algum texto incorreto, caractere japonês residual, problema de apresentação, falha sonora ou travamento? Abra uma Issue neste repositório e informe o emulador e sua versão, a cena, os passos para reproduzir o problema e, se possível, uma captura de tela ou savestate. Informe também o CRC32 da ROM traduzida. Não envie arquivos de ROM.
 
 ## Créditos
 
-**Soldier Dream Projects** — Inovação e Nostalgia | DEV • RETRO • WEB.
+### Tradução e desenvolvimento
 
-**LVICTOR (2026)** — direção do projeto, decisões editoriais e revisão.  
-**ChatGPT (OpenAI) e Claude (Anthropic)** — assistência à tradução, engenharia reversa, desenvolvimento e testes.
+| Responsável | Contribuição |
+|---|---|
+| **LVICTOR** | Idealização, direção do projeto, decisões editoriais e revisão da tradução. |
+| **ChatGPT (OpenAI)** | Assistência à tradução, engenharia reversa, programação e testes técnicos. |
+| **Claude (Anthropic)** | Assistência técnica à tradução, desenvolvimento, análise e testes. |
+| **Soldier Dream Projects** | Identidade institucional do projeto independente de tradução. |
 
-Obra original de Masami Kurumada. Os direitos sobre o jogo e seus personagens pertencem aos respectivos titulares. Este é um projeto independente de fãs, sem vínculo com a Bandai ou demais detentores dos direitos. Distribui-se exclusivamente o patch de tradução e sua documentação; nenhuma ROM é fornecida.
+### Obra original
+
+- **Masami Kurumada** — criação de Saint Seiya.
+- **Shueisha e Toei Animation** — titulares associados à obra original e à adaptação animada.
+- **Bandai (2003)** — publicação do jogo original.
+
+## Aviso legal
+
+Os direitos sobre a obra, o jogo, seus personagens e demais elementos originais pertencem aos respectivos titulares. Este é um projeto independente de fãs, sem vínculo oficial com a Bandai ou os demais detentores dos direitos. Distribui-se exclusivamente o patch de tradução e sua documentação; nenhuma ROM completa é fornecida.
+
+---
+
+**[SOLDIER DREAM PROJECTS](https://lvictorma.github.io/)**  
+Inovação e Nostalgia  
+DEV • RETRO • WEB
