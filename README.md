@@ -3,6 +3,12 @@
 **Os Cavaleiros do Zodíaco: A Lenda Dourada — Edição Completa**  
 **WonderSwan Color • Bandai • 2003 • Versão 0.90**
 
+## ⬇️ Downloads
+
+[![Baixar tradução v0.90](https://img.shields.io/badge/Baixar_tradu%C3%A7%C3%A3o-v0.90-238636?style=for-the-badge)](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/releases/download/v0.90/Saint-Seiya-Perfect-Edition-WSC-PTBR-v0.90.zip)
+
+**[Página da release v0.90](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/releases/tag/v0.90)** · [Todas as versões](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/releases)
+
 ## Sobre o projeto
 
 Projeto independente de tradução integral para o português brasileiro de *Saint Seiya: Ougon Densetsu Hen — Perfect Edition*, jogo lançado no Japão para WonderSwan Color que reúne e recria as aventuras dos dois jogos clássicos de Saint Seiya do Famicom. Acompanhe Seiya e os demais Cavaleiros de Bronze da Guerra Galática à batalha no Santuário, combinando exploração, treinamento e combates estratégicos.
