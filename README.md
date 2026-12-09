@@ -3,7 +3,7 @@
 **Os Cavaleiros do Zodíaco: A Lenda Dourada — Edição Completa**  
 **WonderSwan Color • Bandai • 2003 • Versão 0.90**
 
-![Tela inicial](screenshots/01-titulo.png)
+<img src="screenshots/01-titulo.png" width="560" alt="Tela inicial">
 
 ## ⬇️ Downloads
 
