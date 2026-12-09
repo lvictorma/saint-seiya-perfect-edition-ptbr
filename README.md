@@ -3,13 +3,15 @@
 **Os Cavaleiros do Zodíaco: A Lenda Dourada — Edição Completa**  
 **WonderSwan Color • Bandai • 2003 • Versão 0.90**
 
-<img src="screenshots/01-titulo.png" width="560" alt="Tela inicial">
+<img src="screenshots/01-titulo.png" width="600" alt="Tela inicial">
 
 ## ⬇️ Downloads
 
 [![Baixar tradução v0.90](https://img.shields.io/badge/Baixar_tradu%C3%A7%C3%A3o-v0.90-238636?style=for-the-badge)](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/releases/download/v0.90/Saint-Seiya-Perfect-Edition-WSC-PTBR-v0.90.zip)
 
 **[Página da release v0.90](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/releases/tag/v0.90)** · [Todas as versões](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/releases)
+
+O pacote ZIP e o patch IPS individual estão disponíveis na página da release.
 
 ## Sobre o projeto
 
@@ -80,10 +82,6 @@ A tradução está completa e passou por diversas etapas de testes técnicos e d
 
 A v0.90 é uma versão pública de testes, anterior à homologação definitiva da versão 1.0. Não houve homologação em hardware físico nem campanhas contínuas independentes desde Novo Jogo no Mesen e no Ares. A auditoria gráfica foi ampla, mas não exaustiva. Algumas inscrições raras foram verificadas em laboratório, sem confirmação de todos os seus acionamentos naturais. Nenhuma mudança de jogabilidade foi introduzida para forçar sua exibição.
 
-## 📦 Downloads
-
-Acesse a [Release v0.90](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/releases/tag/v0.90) para baixar gratuitamente o pacote `Saint-Seiya-Perfect-Edition-WSC-PTBR-v0.90.zip` ou o patch IPS individual.
-
 ## 🔧 Instruções de instalação
 
 Extraia os arquivos do pacote ZIP e aplique `Saint-Seiya-Perfect-Edition-WSC-PTBR-v0.90.ips` à sua própria cópia da ROM japonesa original, com o aplicador Python incluso, Floating IPS ou outro aplicador IPS compatível.
@@ -124,6 +122,8 @@ A participação da comunidade é bem-vinda para a revisão final. Encontrou alg
 
 - [Soldier Dream Projects — Portal oficial](https://lvictorma.github.io/)
 - [Soldier Dream Projects — GitHub](https://github.com/lvictorma)
+- [Saint Seiya: Ougon Densetsu — NES](https://github.com/lvictorma/saint-seiya-ougon-densetsu-ptbr)
+- [Saint Seiya: Ougon Densetsu Kanketsu Hen — NES](https://github.com/lvictorma/saint-seiya-ougon-densetsu-kanketsu-hen-ptbr)
 - [Saint Seiya: Saint Paradise — Game Boy](https://github.com/lvictorma/saint-seiya-paradise-ptbr)
 - [Discussões da comunidade](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr/discussions)
 
